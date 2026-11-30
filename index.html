@@ -1,0 +1,2223 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Threefold 26'Club — Official Store</title>
+  <meta name="description" content="Official Store Threefold 26'Club — T-Shirt Oversized Boxy Sablon Premium DTF FILM (Combed 24s &amp; Heavyweight 16s Built Up), Knockout Long Sleeve Combed 24s, dan Kaos Reguler Series." />
+
+  <!-- Favicon Dinamis (Logo Asli User) -->
+  <link id="dynamicFavicon" rel="icon" type="image/jpeg" href="./IMG_1446_2_2.jpg" />
+
+  <!-- Google Fonts: Oswald (Display) & Inter (Body UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Oswald', 'Impact', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            surface: '#111114',
+            elevated: '#18181b',
+            accent: '#f59e0b',
+            streetred: '#ef4444',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-obsidian text-zinc-100 font-sans antialiased selection:bg-accent selection:text-obsidian overflow-x-hidden">
+
+  <!-- ==================== HEADER STICKY ==================== -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Brand Logo Asli User (Mode Crop Ikon Simbol) -->
+        <a id="brandLogoTrigger" href="#beranda" class="flex items-center gap-3 group focus:outline-none" aria-label="Threefold 26'Club Beranda">
+          <div class="brand-logo-slot relative overflow-hidden rounded-xl bg-obsidian border border-zinc-800/90 w-11 h-11 sm:w-12 sm:h-12 shrink-0 flex items-center justify-center group-hover:border-accent/70 transition-colors">
+            <img
+              src="./IMG_1446_2_2.jpg"
+              alt="Logo Threefold 26'Club"
+              class="brand-logo-img w-full h-full object-cover object-[50%_24%] scale-[1.42] mix-blend-lighten transition-transform duration-300 group-hover:scale-[1.48]"
+            />
+          </div>
+          <div class="leading-none">
+            <span class="block font-display text-lg sm:text-xl font-bold tracking-wider uppercase text-white">THREEFOLD <span class="text-accent">26'CLUB</span></span>
+            <span class="block text-[10px] sm:text-[11px] font-medium tracking-[0.22em] uppercase text-zinc-400 mt-0.5">Official Store</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300" aria-label="Navigasi Utama">
+          <a href="#etalase" class="hover:text-white transition-colors">Etalase</a>
+          <a href="#daftar-harga" class="hover:text-white transition-colors">Daftar Harga &amp; Bahan</a>
+          <a href="#size-chart" class="hover:text-white transition-colors">Size Chart</a>
+          <a href="#kontak" class="hover:text-white transition-colors">Kontak</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Tombol Cari -->
+          <button
+            id="headerSearchBtn"
+            type="button"
+            class="p-2.5 rounded-xl bg-surface border border-zinc-800 text-zinc-300 hover:text-white hover:border-zinc-600 transition-colors"
+            aria-label="Cari produk"
+            title="Cari produk"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
+            </svg>
+          </button>
+
+          <!-- Tombol Keranjang -->
+          <button
+            id="openCartBtn"
+            type="button"
+            class="relative inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white text-obsidian font-semibold text-sm hover:bg-accent transition-colors"
+            aria-label="Buka keranjang belanja"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l-1 13H7L6 7z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 7V5a3 3 0 016 0v2" />
+            </svg>
+            <span class="hidden sm:inline">Keranjang</span>
+            <span id="cartBadge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-obsidian text-white text-xs font-bold">0</span>
+          </button>
+
+          <!-- Tombol Menu Mobile -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            class="md:hidden p-2.5 rounded-xl bg-surface border border-zinc-800 text-zinc-300 hover:text-white transition-colors"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Dropdown -->
+      <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-zinc-800/80 pt-3">
+        <nav class="flex flex-col gap-1 text-sm font-medium text-zinc-300">
+          <a href="#etalase" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-elevated hover:text-white">Etalase Produk</a>
+          <a href="#daftar-harga" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-elevated hover:text-white">Daftar Harga &amp; Bahan</a>
+          <a href="#size-chart" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-elevated hover:text-white">Size Chart &amp; Kalkulator</a>
+          <a href="#kontak" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-elevated hover:text-white">Kontak &amp; Admin WA</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="beranda" class="relative overflow-hidden border-b border-zinc-800/80">
+    <!-- Background subtle radial glow -->
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(245,158,11,0.12),_transparent_55%),radial-gradient(ellipse_at_bottom_left,_rgba(239,68,68,0.08),_transparent_50%)]"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-elevated border border-zinc-700/80 text-xs font-semibold tracking-wider uppercase text-accent">
+            <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+            Drop Resmi 2026 — Streetwear Essentials
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-tight text-white leading-[1.05]">
+            THREEFOLD <span class="text-accent">26'CLUB</span><br />
+            <span class="text-zinc-300">BUILT FOR THE STREETS.</span>
+          </h1>
+
+          <p class="text-zinc-400 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Katalog resmi <strong class="text-white">Threefold 26'Club</strong> menghadirkan koleksi andalan:
+            <strong class="text-zinc-200">T-Shirt Oversized Boxy Sablon Premium DTF FILM</strong> (Cotton Combed 24s &amp; Heavyweight 16s Built Up Tebal),
+            <strong class="text-zinc-200">Knockout Long Sleeve</strong> (Cotton Combed 24s), serta
+            <strong class="text-zinc-200">Kaos Reguler Threefold 26'Club Series</strong> (Cotton Combed 30s &amp; 24s).
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#etalase" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-obsidian font-display font-bold uppercase tracking-wider text-sm hover:bg-accent transition-colors">
+              Lihat Etalase
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#daftar-harga" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-surface border border-zinc-700 text-white font-display font-bold uppercase tracking-wider text-sm hover:border-accent hover:text-accent transition-colors">
+              Daftar Harga &amp; Bahan
+            </a>
+          </div>
+
+          <!-- Quick Spec Bar -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-4 border-t border-zinc-800/80 max-w-xl">
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-white">16s – 30s</p>
+              <p class="text-xs text-zinc-400">Pilihan Cotton Combed</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-accent">DTF FILM</p>
+              <p class="text-xs text-zinc-400">Sablon Tajam &amp; Tahan Lama</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-white">2 Admin WA</p>
+              <p class="text-xs text-zinc-400">Respon Cepat &amp; Resmi</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Dual Lineup Highlight Card -->
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+          <!-- Highlight 1: T-Shirt -->
+          <div class="p-5 sm:p-6 rounded-2xl bg-surface border border-zinc-800 hover:border-accent/60 transition-colors">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-accent/15 text-accent text-[11px] font-bold uppercase tracking-wider mb-2">Lini 01 — T-Shirt</span>
+                <h2 class="font-display text-xl sm:text-2xl font-bold uppercase text-white">Oversized Boxy DTF FILM &amp; Reguler</h2>
+                <p class="text-xs sm:text-sm text-zinc-400 mt-1.5">
+                  Model Oversized Boxy (Combed 24s &amp; Heavyweight 16s Built Up Tebal) dengan 6 pilihan warna, serta Kaos Reguler Series (Combed 30s &amp; 24s).
+                </p>
+              </div>
+              <div class="shrink-0 text-right">
+                <span class="block text-[11px] text-zinc-500 uppercase">Mulai</span>
+                <span class="font-display text-lg font-bold text-white">Rp 110K</span>
+              </div>
+            </div>
+            <button type="button" data-quick-cat="dtf" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-accent hover:text-white transition-colors">
+              Jelajahi T-Shirt Premium
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+
+          <!-- Highlight 2: Long Sleeve -->
+          <div class="p-5 sm:p-6 rounded-2xl bg-surface border border-zinc-800 hover:border-streetred/60 transition-colors">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-streetred/15 text-streetred text-[11px] font-bold uppercase tracking-wider mb-2">Lini 02 — Long Sleeve</span>
+                <h2 class="font-display text-xl sm:text-2xl font-bold uppercase text-white">Knockout Long Sleeve</h2>
+                <p class="text-xs sm:text-sm text-zinc-400 mt-1.5">
+                  Koleksi lengan panjang berbahan Cotton Combed 24s yang lembut, nyaman dipakai harian maupun layering. Tersedia warna Hitam &amp; Putih.
+                </p>
+              </div>
+              <div class="shrink-0 text-right">
+                <span class="block text-[11px] text-zinc-500 uppercase">Harga</span>
+                <span class="font-display text-lg font-bold text-white">Rp 199K</span>
+              </div>
+            </div>
+            <button type="button" data-quick-cat="longsleeve" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-streetred hover:text-white transition-colors">
+              Jelajahi Long Sleeve
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ETALASE PRODUK INTERAKTIF ==================== -->
+  <section id="etalase" class="py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header Section -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-accent">Katalog Resmi</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">Etalase Threefold 26'Club</h2>
+          <p class="text-sm text-zinc-400 mt-1.5">Koleksi T-Shirt Oversized Boxy Premium Sablon DTF FILM, Knockout Long Sleeve, dan Kaos Reguler Series.</p>
+        </div>
+
+        <!-- Panel Upload Media Admin (Tersembunyi dari Konsumen; aktif via ?admin=1 atau klik logo 5x) -->
+        <div id="adminMediaBar" class="hidden flex-wrap items-center gap-2.5">
+          <input id="localPhotoInput" type="file" multiple accept="image/*" class="hidden" />
+          <label
+            for="localPhotoInput"
+            class="cursor-pointer inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-elevated border border-accent/50 text-accent hover:bg-accent hover:text-obsidian font-semibold text-xs sm:text-sm transition-colors"
+            title="Pilih banyak file foto produk sekaligus"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Upload Foto Produk &amp; Logo
+          </label>
+
+          <input id="localLogoInput" type="file" accept="image/*" class="hidden" />
+          <label
+            for="localLogoInput"
+            class="cursor-pointer inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface border border-zinc-700 text-zinc-200 hover:border-white hover:text-white font-semibold text-xs sm:text-sm transition-colors"
+            title="Upload file gambar apa saja untuk dijadikan logo utama toko"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+            Upload Logo Toko
+          </label>
+
+          <span id="localPhotoStatus" class="hidden text-xs font-medium px-3 py-1.5 rounded-lg bg-emerald-500/15 text-emerald-400 border border-emerald-500/30"></span>
+        </div>
+      </div>
+
+      <!-- Filter Bar: Kategori + Search + Sort -->
+      <div class="p-4 rounded-2xl bg-surface border border-zinc-800 mb-8 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <!-- Filter Kategori -->
+          <div id="categoryTabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter kategori produk">
+            <button type="button" data-cat="all" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-white text-obsidian">Semua (10)</button>
+            <button type="button" data-cat="dtf" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-elevated text-zinc-300 hover:text-white border border-zinc-800">Premium Sablon DTF FILM</button>
+            <button type="button" data-cat="longsleeve" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-elevated text-zinc-300 hover:text-white border border-zinc-800">Long Sleeve</button>
+            <button type="button" data-cat="reguler" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-elevated text-zinc-300 hover:text-white border border-zinc-800">Kaos Reguler</button>
+          </div>
+
+          <!-- Search & Sort -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto">
+            <div class="relative flex-1 sm:w-64">
+              <svg class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7" />
+                <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
+              </svg>
+              <input
+                id="searchInput"
+                type="text"
+                placeholder="Cari Knockout, Supermoto, 16s..."
+                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-obsidian border border-zinc-800 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-accent"
+              />
+            </div>
+
+            <select
+              id="sortSelect"
+              aria-label="Urutkan produk"
+              class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-zinc-800 text-sm text-zinc-200 focus:outline-none focus:border-accent"
+            >
+              <option value="featured">Urutkan: Rekomendasi</option>
+              <option value="price-asc">Harga: Terendah</option>
+              <option value="price-desc">Harga: Tertinggi</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
+        <!-- Kartu produk dirender otomatis oleh JavaScript -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden text-center py-16 px-4 rounded-2xl bg-surface border border-zinc-800">
+        <p class="font-display text-2xl font-bold uppercase text-white">Produk Tidak Ditemukan</p>
+        <p class="text-sm text-zinc-400 mt-1">Coba kata kunci lain atau reset filter kategori.</p>
+        <button id="resetFilterBtn" type="button" class="mt-4 px-5 py-2.5 rounded-xl bg-white text-obsidian font-semibold text-sm hover:bg-accent transition-colors">
+          Tampilkan Semua Produk
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DAFTAR HARGA & SPESIFIKASI BAHAN ==================== -->
+  <section id="daftar-harga" class="py-14 sm:py-20 bg-surface/60 border-y border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-accent">Transparansi Bahan</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">Daftar Harga &amp; Spesifikasi Bahan</h2>
+        <p class="text-sm text-zinc-400 mt-2">
+          Setiap lini dirancang dengan ketebalan gramasi dan potongan model yang jelas agar Anda bisa memilih karakter kain paling sesuai.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Card 1: Premium Sablon DTF FILM -->
+        <div class="rounded-2xl bg-surface border border-zinc-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-lg bg-accent/15 text-accent text-xs font-bold uppercase tracking-wider">Kategori 01</span>
+              <span class="text-xs text-zinc-400 font-medium">T-Shirt Oversized Boxy</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold uppercase text-white">Premium Sablon DTF FILM</h3>
+            <p class="text-xs text-zinc-400 mt-1 mb-5">
+              Model <strong class="text-zinc-200">T-Shirt Oversized Boxy</strong> dengan Sablon Premium DTF FILM presisi tinggi. Pilihan warna: <strong class="text-zinc-200">Black, White, Grey, Navy, Pink, Maroon</strong>.
+            </p>
+
+            <div class="space-y-3">
+              <div class="p-3.5 rounded-xl bg-obsidian border border-zinc-800/90">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <p class="text-sm font-semibold text-white">T-Shirt Cotton Combed 24s Premium Sablon DTF FILM</p>
+                    <p class="text-xs text-zinc-400 mt-0.5">Model Oversized Boxy • Black, White, Grey, Navy, Pink, Maroon</p>
+                  </div>
+                  <span class="font-display text-base font-bold text-accent whitespace-nowrap">Rp 149.000</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-obsidian border border-accent/40">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <p class="text-sm font-semibold text-white">T-Shirt Heavyweight 16s Built Up Tebal Premium Sablon DTF FILM</p>
+                    <p class="text-xs text-zinc-400 mt-0.5">Model Oversized Boxy • Tanpa Jahitan Samping • 6 Pilihan Warna</p>
+                  </div>
+                  <span class="font-display text-base font-bold text-accent whitespace-nowrap">Rp 199.000</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" data-quick-cat="dtf" class="mt-6 w-full py-2.5 rounded-xl bg-elevated hover:bg-white hover:text-obsidian text-white text-xs font-bold uppercase tracking-wider transition-colors">
+            Lihat Produk DTF FILM
+          </button>
+        </div>
+
+        <!-- Card 2: Long Sleeve -->
+        <div class="rounded-2xl bg-surface border border-zinc-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-lg bg-streetred/15 text-streetred text-xs font-bold uppercase tracking-wider">Kategori 02</span>
+              <span class="text-xs text-zinc-400 font-medium">Long Sleeve</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold uppercase text-white">Knockout Long Sleeve</h3>
+            <p class="text-xs text-zinc-400 mt-1 mb-5">
+              Koleksi lengan panjang bergaya streetwear dengan siluet jatuh rapi untuk harian maupun layering. Tersedia warna <strong class="text-zinc-200">Hitam &amp; Putih</strong>.
+            </p>
+
+            <div class="space-y-3">
+              <div class="p-3.5 rounded-xl bg-obsidian border border-streetred/40">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <p class="text-sm font-semibold text-white">Knockout Long Sleeve — Cotton Combed 24s</p>
+                    <p class="text-xs text-zinc-400 mt-0.5">Bahan Cotton Combed 24s • Tersedia warna Hitam dan Putih</p>
+                  </div>
+                  <span class="font-display text-base font-bold text-accent whitespace-nowrap">Rp 199.000</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" data-quick-cat="longsleeve" class="mt-6 w-full py-2.5 rounded-xl bg-elevated hover:bg-white hover:text-obsidian text-white text-xs font-bold uppercase tracking-wider transition-colors">
+            Lihat Produk Long Sleeve
+          </button>
+        </div>
+
+        <!-- Card 3: Kaos Reguler -->
+        <div class="rounded-2xl bg-surface border border-zinc-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-lg bg-zinc-700/60 text-zinc-200 text-xs font-bold uppercase tracking-wider">Kategori 03</span>
+              <span class="text-xs text-zinc-400 font-medium">Model Reguler</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold uppercase text-white">Kaos Reguler — Threefold 26'Club Series</h3>
+            <p class="text-xs text-zinc-400 mt-1 mb-5">
+              Potongan <strong class="text-zinc-200">Model Reguler</strong> dengan Sablon DTF presisi dan 100% Cotton Combed adem. Pilihan warna: <strong class="text-zinc-200">Black, White, Navy</strong>.
+            </p>
+
+            <div class="space-y-3">
+              <div class="p-3.5 rounded-xl bg-obsidian border border-zinc-800/90">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <p class="text-sm font-semibold text-white">T-Shirt Cotton Combed 30s Premium (Model Reguler) Sablon DTF</p>
+                    <p class="text-xs text-zinc-400 mt-0.5">Ringan, adem • Warna: Black, White, Navy</p>
+                  </div>
+                  <span class="font-display text-base font-bold text-accent whitespace-nowrap">Rp 110.000</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-obsidian border border-zinc-800/90">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <p class="text-sm font-semibold text-white">T-Shirt Cotton Combed 24s Premium (Model Reguler) Sablon DTF</p>
+                    <p class="text-xs text-zinc-400 mt-0.5">Ketebalan menengah, tidak menerawang • Black, White, Navy</p>
+                  </div>
+                  <span class="font-display text-base font-bold text-accent whitespace-nowrap">Rp 130.000</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" data-quick-cat="reguler" class="mt-6 w-full py-2.5 rounded-xl bg-elevated hover:bg-white hover:text-obsidian text-white text-xs font-bold uppercase tracking-wider transition-colors">
+            Lihat Produk Reguler
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SIZE CHART & KALKULATOR UKURAN ==================== -->
+  <section id="size-chart" class="py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-accent">Panduan Ukuran</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">Size Chart &amp; Kalkulator Ukuran</h2>
+        <p class="text-sm text-zinc-400 mt-2">Semua pengukuran dalam sentimeter (cm) dengan toleransi jahit ±1–2 cm.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Tabel Size Chart (7 kolom) -->
+        <div class="lg:col-span-7 rounded-2xl bg-surface border border-zinc-800 p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div class="inline-flex p-1 rounded-xl bg-obsidian border border-zinc-800" role="tablist">
+              <button type="button" id="sizeTabTee" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-obsidian transition-colors">T-Shirt</button>
+              <button type="button" id="sizeTabLongSleeve" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-zinc-400 hover:text-white transition-colors">Long Sleeve</button>
+            </div>
+            <span class="text-xs text-zinc-400">Satuan: cm (Lebar × Panjang)</span>
+          </div>
+
+          <!-- Tabel T-Shirt -->
+          <div id="sizeTableTee" class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="border-b border-zinc-800 text-xs uppercase tracking-wider text-zinc-400">
+                  <th class="py-3 px-3">Ukuran</th>
+                  <th class="py-3 px-3">Lebar Dada</th>
+                  <th class="py-3 px-3">Panjang Baju</th>
+                  <th class="py-3 px-3">Panjang Lengan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800/70 text-zinc-200">
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">S</td><td class="py-3 px-3">48 cm</td><td class="py-3 px-3">68 cm</td><td class="py-3 px-3">21 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">M</td><td class="py-3 px-3">51 cm</td><td class="py-3 px-3">71 cm</td><td class="py-3 px-3">22 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">L</td><td class="py-3 px-3">54 cm</td><td class="py-3 px-3">74 cm</td><td class="py-3 px-3">23 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">XL</td><td class="py-3 px-3">57 cm</td><td class="py-3 px-3">76 cm</td><td class="py-3 px-3">24 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">XXL</td><td class="py-3 px-3">60 cm</td><td class="py-3 px-3">79 cm</td><td class="py-3 px-3">25 cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Tabel Long Sleeve -->
+          <div id="sizeTableLongSleeve" class="hidden overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="border-b border-zinc-800 text-xs uppercase tracking-wider text-zinc-400">
+                  <th class="py-3 px-3">Ukuran</th>
+                  <th class="py-3 px-3">Lebar Dada</th>
+                  <th class="py-3 px-3">Panjang Badan</th>
+                  <th class="py-3 px-3">Panjang Lengan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800/70 text-zinc-200">
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">S</td><td class="py-3 px-3">50 cm</td><td class="py-3 px-3">68 cm</td><td class="py-3 px-3">58 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">M</td><td class="py-3 px-3">53 cm</td><td class="py-3 px-3">71 cm</td><td class="py-3 px-3">60 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">L</td><td class="py-3 px-3">56 cm</td><td class="py-3 px-3">74 cm</td><td class="py-3 px-3">62 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">XL</td><td class="py-3 px-3">59 cm</td><td class="py-3 px-3">76 cm</td><td class="py-3 px-3">64 cm</td></tr>
+                <tr class="hover:bg-elevated/60"><td class="py-3 px-3 font-bold text-white">XXL</td><td class="py-3 px-3">62 cm</td><td class="py-3 px-3">79 cm</td><td class="py-3 px-3">66 cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="text-xs text-zinc-500 mt-4">
+            Catatan: Kategori Premium Sablon DTF FILM menggunakan potongan T-Shirt Oversized Boxy yang lebih lebar dibanding Model Reguler.
+          </p>
+        </div>
+
+        <!-- Kalkulator Rekomendasi Ukuran (5 kolom) -->
+        <div class="lg:col-span-5 rounded-2xl bg-surface border border-zinc-800 p-5 sm:p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold uppercase text-white">Kalkulator Ukuran Otomatis</h3>
+            <p class="text-xs text-zinc-400 mt-1 mb-5">Masukkan tinggi, berat badan, dan gaya fit favorit Anda.</p>
+
+            <form id="sizeCalcForm" class="space-y-4">
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label for="calcHeight" class="block text-xs font-medium text-zinc-300 mb-1.5">Tinggi Badan (cm)</label>
+                  <input id="calcHeight" type="number" min="130" max="220" value="172" required class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-zinc-800 text-sm text-white focus:outline-none focus:border-accent" />
+                </div>
+                <div>
+                  <label for="calcWeight" class="block text-xs font-medium text-zinc-300 mb-1.5">Berat Badan (kg)</label>
+                  <input id="calcWeight" type="number" min="35" max="150" value="66" required class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-zinc-800 text-sm text-white focus:outline-none focus:border-accent" />
+                </div>
+              </div>
+
+              <div>
+                <span class="block text-xs font-medium text-zinc-300 mb-1.5">Preferensi Fit</span>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="fitPref" value="regular" checked class="peer sr-only" />
+                    <div class="px-3 py-2.5 rounded-xl border border-zinc-800 bg-obsidian text-center text-xs sm:text-sm font-semibold text-zinc-400 peer-checked:border-accent peer-checked:text-accent peer-checked:bg-accent/10 transition-colors">
+                      Model Reguler
+                    </div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="fitPref" value="oversized" class="peer sr-only" />
+                    <div class="px-3 py-2.5 rounded-xl border border-zinc-800 bg-obsidian text-center text-xs sm:text-sm font-semibold text-zinc-400 peer-checked:border-accent peer-checked:text-accent peer-checked:bg-accent/10 transition-colors">
+                      Oversized Boxy
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <button type="submit" class="w-full py-3 rounded-xl bg-white text-obsidian font-display font-bold uppercase tracking-wider text-sm hover:bg-accent transition-colors">
+                Hitung Rekomendasi Ukuran
+              </button>
+            </form>
+          </div>
+
+          <!-- Hasil Kalkulator -->
+          <div id="sizeCalcResult" class="mt-5 p-4 rounded-xl bg-obsidian border border-zinc-800">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-zinc-400">Rekomendasi Ukuran Anda</span>
+                <p id="calcResultDesc" class="text-xs text-zinc-300 mt-1">Ideal untuk postur 172 cm / 66 kg dengan potongan Model Reguler.</p>
+              </div>
+              <span id="calcResultBadge" class="shrink-0 w-14 h-14 rounded-xl bg-accent/15 border border-accent/40 text-accent font-display text-2xl font-bold flex items-center justify-center">L</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER & KONTAK DUAL ADMIN ==================== -->
+  <footer id="kontak" class="bg-surface border-t border-zinc-800/90 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-zinc-800">
+        <!-- Brand Info dengan Logo Asli User (Mode Crop Ikon Simbol) -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3 group">
+            <div class="brand-logo-slot relative overflow-hidden rounded-xl bg-obsidian border border-zinc-800/90 w-11 h-11 shrink-0 flex items-center justify-center">
+              <img
+                src="./IMG_1446_2_2.jpg"
+                alt="Logo Footer Threefold 26'Club"
+                class="brand-logo-img w-full h-full object-cover object-[50%_24%] scale-[1.42] mix-blend-lighten transition-transform duration-300 group-hover:scale-[1.48]"
+              />
+            </div>
+            <div>
+              <span class="block font-display text-xl font-bold tracking-wider uppercase text-white">THREEFOLD <span class="text-accent">26'CLUB</span></span>
+              <span class="block text-[11px] uppercase tracking-[0.22em] text-zinc-400">Official Streetwear Store</span>
+            </div>
+          </div>
+          <p class="text-sm text-zinc-400 leading-relaxed max-w-md">
+            Fokus pada kualitas kain Cotton Combed 30s, 24s, hingga Heavyweight 16s Built Up tanpa jahitan samping, sablon Premium DTF FILM presisi, serta Knockout Long Sleeve.
+          </p>
+        </div>
+
+        <!-- Tautan Cepat -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="font-display text-sm font-bold uppercase tracking-wider text-white">Tautan Cepat</h3>
+          <ul class="space-y-2 text-sm text-zinc-400">
+            <li><a href="#etalase" class="hover:text-accent transition-colors">Etalase Produk</a></li>
+            <li><a href="#daftar-harga" class="hover:text-accent transition-colors">Daftar Harga &amp; Bahan</a></li>
+            <li><a href="#size-chart" class="hover:text-accent transition-colors">Size Chart &amp; Kalkulator</a></li>
+            <li><button type="button" id="footerOpenCartBtn" class="hover:text-accent transition-colors">Buka Keranjang Belanja</button></li>
+          </ul>
+        </div>
+
+        <!-- Kontak WhatsApp 2 Admin -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="font-display text-sm font-bold uppercase tracking-wider text-white">Kontak &amp; Pemesanan WhatsApp</h3>
+          <p class="text-xs text-zinc-400">Pilih salah satu admin resmi kami untuk konsultasi ukuran, stok, atau pemesanan langsung:</p>
+          <div class="space-y-2.5 pt-1">
+            <a
+              href="https://wa.me/6282211473928?text=Halo%20Admin%201%20Threefold%2026'Club%2C%20saya%20ingin%20tanya%20produk."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-between gap-3 p-3 rounded-xl bg-obsidian border border-zinc-800 hover:border-emerald-500/60 transition-colors group"
+            >
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.01c0 1.76.46 3.48 1.34 4.99L2 22l5.15-1.35a9.97 9.97 0 004.88 1.27h.01c5.52 0 10.01-4.49 10.01-10.01S17.55 2 12.031 2zm5.83 14.17c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.19.11-1.92-.12-.45-.14-1.02-.34-1.76-.66-3.1-1.34-5.12-4.49-5.28-4.7-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39.21 0 .41.01.59.02.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.34.03.54-.1.21-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.21.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1 .31.15.52.23.59.36.08.13.08.75-.17 1.45z" /></svg>
+                </span>
+                <div>
+                  <span class="block text-xs font-bold uppercase text-white group-hover:text-emerald-400 transition-colors">Admin 1 — Official WA</span>
+                  <span class="block text-xs text-zinc-400">+62 822-1147-3928</span>
+                </div>
+              </div>
+              <span class="text-xs font-semibold text-emerald-400">Chat →</span>
+            </a>
+
+            <a
+              href="https://wa.me/6281222511369?text=Halo%20Admin%202%20Threefold%2026'Club%2C%20saya%20ingin%20tanya%20produk."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-between gap-3 p-3 rounded-xl bg-obsidian border border-zinc-800 hover:border-emerald-500/60 transition-colors group"
+            >
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.01c0 1.76.46 3.48 1.34 4.99L2 22l5.15-1.35a9.97 9.97 0 004.88 1.27h.01c5.52 0 10.01-4.49 10.01-10.01S17.55 2 12.031 2zm5.83 14.17c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.19.11-1.92-.12-.45-.14-1.02-.34-1.76-.66-3.1-1.34-5.12-4.49-5.28-4.7-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39.21 0 .41.01.59.02.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.34.03.54-.1.21-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.21.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1 .31.15.52.23.59.36.08.13.08.75-.17 1.45z" /></svg>
+                </span>
+                <div>
+                  <span class="block text-xs font-bold uppercase text-white group-hover:text-emerald-400 transition-colors">Admin 2 — Official WA</span>
+                  <span class="block text-xs text-zinc-400">+62 812-2251-1369</span>
+                </div>
+              </div>
+              <span class="text-xs font-semibold text-emerald-400">Chat →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
+        <p>&copy; 2026 Threefold 26'Club — Official Store. Seluruh hak cipta dilindungi.</p>
+        <p>T-Shirt Oversized Boxy DTF FILM • Knockout Long Sleeve • Kaos Reguler Series</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL DETAIL PRODUK (QUICK VIEW) ==================== -->
+  <div id="productModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-2xl bg-surface border border-zinc-800 shadow-2xl">
+      <!-- Close Button -->
+      <button
+        id="closeModalBtn"
+        type="button"
+        class="sticky float-right top-3 right-3 z-20 m-3 p-2 rounded-xl bg-obsidian/90 border border-zinc-700 text-zinc-300 hover:text-white hover:border-white transition-colors"
+        aria-label="Tutup detail produk"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 p-5 sm:p-7 clear-both md:clear-none">
+        <!-- Foto Produk Besar -->
+        <div class="md:col-span-5 space-y-2.5">
+          <div id="modalImageBox" class="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-obsidian border border-zinc-800 flex items-center justify-center">
+            <!-- Diisi dinamis oleh JS -->
+          </div>
+          <!-- Tombol Upload Foto Khusus Produk Ini (Hanya muncul di Mode Admin) -->
+          <div id="modalSinglePhotoBox" class="hidden">
+            <input id="modalSinglePhotoInput" type="file" accept="image/*" class="hidden" />
+            <label
+              for="modalSinglePhotoInput"
+              class="cursor-pointer w-full py-2 px-3 rounded-xl bg-obsidian border border-zinc-800 hover:border-accent text-zinc-300 hover:text-accent text-xs font-semibold flex items-center justify-center gap-2 transition-colors"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              Ganti / Upload Foto Produk Ini
+            </label>
+          </div>
+        </div>
+
+        <!-- Detail & Selector Varian -->
+        <div class="md:col-span-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div>
+              <span id="modalCategoryBadge" class="inline-block px-2.5 py-1 rounded-lg bg-accent/15 text-accent text-[11px] font-bold uppercase tracking-wider"></span>
+              <h3 id="modalTitle" class="font-display text-2xl sm:text-3xl font-bold uppercase text-white mt-2"></h3>
+              <p id="modalPrice" class="font-display text-2xl font-bold text-accent mt-1"></p>
+            </div>
+
+            <!-- Deskripsi Bahan & Model Potongan -->
+            <div class="p-3.5 rounded-xl bg-obsidian border border-zinc-800 text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              <p id="modalVariantSpec" class="font-semibold text-white"></p>
+              <p id="modalDesc" class="text-zinc-400 mt-1"></p>
+            </div>
+
+            <!-- Pemilih Varian Bahan -->
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Pilih Varian Bahan</span>
+              <div id="modalVariantOptions" class="grid grid-cols-1 gap-2">
+                <!-- Diisi dinamis oleh JS -->
+              </div>
+            </div>
+
+            <!-- Pemilih Warna -->
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-zinc-300">Pilih Warna</span>
+                <span id="modalSelectedColorLabel" class="text-xs font-semibold text-accent"></span>
+              </div>
+              <div id="modalColorOptions" class="flex flex-wrap gap-2">
+                <!-- Diisi dinamis oleh JS -->
+              </div>
+            </div>
+
+            <!-- Pemilih Ukuran & Jumlah -->
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
+              <div class="sm:col-span-8">
+                <span class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Pilih Ukuran</span>
+                <div id="modalSizeOptions" class="grid grid-cols-5 gap-2">
+                  <!-- S, M, L, XL, XXL -->
+                </div>
+              </div>
+              <div class="sm:col-span-4">
+                <span class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Jumlah</span>
+                <div class="flex items-center justify-between rounded-xl bg-obsidian border border-zinc-800 px-2 py-1.5">
+                  <button id="modalQtyMinus" type="button" class="w-8 h-8 rounded-lg hover:bg-elevated text-zinc-300 hover:text-white font-bold" aria-label="Kurangi jumlah">−</button>
+                  <span id="modalQtyValue" class="text-sm font-bold text-white">1</span>
+                  <button id="modalQtyPlus" type="button" class="w-8 h-8 rounded-lg hover:bg-elevated text-zinc-300 hover:text-white font-bold" aria-label="Tambah jumlah">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons Modal -->
+          <div class="space-y-2.5 pt-2 border-t border-zinc-800">
+            <button id="modalAddToCartBtn" type="button" class="w-full py-3.5 rounded-xl bg-white text-obsidian font-display font-bold uppercase tracking-wider text-sm hover:bg-accent transition-colors">
+              + Tambah ke Keranjang
+            </button>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <button id="modalDirectWa1" type="button" class="py-2.5 px-3 rounded-xl bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 hover:bg-emerald-600 hover:text-white text-xs font-bold uppercase tracking-wider transition-colors">
+                Pesan WA Admin 1
+              </button>
+              <button id="modalDirectWa2" type="button" class="py-2.5 px-3 rounded-xl bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 hover:bg-emerald-600 hover:text-white text-xs font-bold uppercase tracking-wider transition-colors">
+                Pesan WA Admin 2
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DRAWER KERANJANG BELANJA ==================== -->
+  <div id="cartDrawer" class="hidden fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label="Keranjang Belanja">
+    <!-- Backdrop -->
+    <div id="cartBackdrop" class="absolute inset-0 bg-black/75 backdrop-blur-sm"></div>
+
+    <!-- Panel Slide-Over -->
+    <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-surface border-l border-zinc-800 shadow-2xl flex flex-col">
+      <!-- Header Cart -->
+      <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-800">
+        <div>
+          <h3 class="font-display text-xl font-bold uppercase text-white">Keranjang Belanja</h3>
+          <p id="cartHeaderCount" class="text-xs text-zinc-400">0 item dipilih</p>
+        </div>
+        <button id="closeCartBtn" type="button" class="p-2 rounded-xl bg-obsidian border border-zinc-800 text-zinc-300 hover:text-white" aria-label="Tutup keranjang">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- List Item -->
+      <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Diisi oleh JS -->
+      </div>
+
+      <!-- Footer Checkout -->
+      <div class="border-t border-zinc-800 p-5 bg-obsidian/70 space-y-4 overflow-y-auto max-h-[55vh]">
+        <!-- Form Opsional Pembeli -->
+        <div class="space-y-2">
+          <input id="buyerName" type="text" placeholder="Nama Penerima (opsional)" class="w-full px-3 py-2 rounded-xl bg-surface border border-zinc-800 text-xs sm:text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-accent" />
+          <textarea id="buyerAddress" rows="2" placeholder="Alamat Pengiriman lengkap (opsional)" class="w-full px-3 py-2 rounded-xl bg-surface border border-zinc-800 text-xs sm:text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-accent resize-none"></textarea>
+        </div>
+
+        <!-- Rincian Total -->
+        <div class="space-y-1.5 text-sm border-t border-zinc-800 pt-3">
+          <div class="flex justify-between text-zinc-400">
+            <span>Subtotal</span>
+            <span id="cartSubtotal">Rp 0</span>
+          </div>
+          <div class="flex justify-between text-base font-bold text-white pt-1 border-t border-zinc-800/80">
+            <span>Total</span>
+            <span id="cartTotal" class="font-display text-lg text-accent">Rp 0</span>
+          </div>
+        </div>
+
+        <!-- Dual Admin Checkout Buttons -->
+        <div class="space-y-2">
+          <button id="checkoutWa1Btn" type="button" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+            <span>Checkout via WA Admin 1</span>
+            <span class="opacity-85 text-[11px]">(+62 822-1147-3928)</span>
+          </button>
+          <button id="checkoutWa2Btn" type="button" class="w-full py-3 px-4 rounded-xl bg-elevated border border-emerald-500/50 hover:bg-emerald-600 text-emerald-300 hover:text-white font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+            <span>Checkout via WA Admin 2</span>
+            <span class="opacity-85 text-[11px]">(+62 812-2251-1369)</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ==================== FLOATING WHATSAPP DUAL-ADMIN ==================== -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2.5">
+    <!-- Popup Pilihan Admin -->
+    <div id="waFloatPopup" class="hidden w-72 rounded-2xl bg-surface border border-zinc-700 shadow-2xl overflow-hidden">
+      <div class="px-4 py-3 bg-emerald-600 text-white flex items-center justify-between">
+        <div>
+          <p class="font-display text-sm font-bold uppercase tracking-wider">Chat Threefold 26'Club</p>
+          <p class="text-[11px] text-emerald-100">Pilih Admin WhatsApp resmi</p>
+        </div>
+        <button id="closeWaPopupBtn" type="button" class="p-1 rounded-lg hover:bg-emerald-700" aria-label="Tutup popup WhatsApp">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div class="p-3 space-y-2">
+        <a
+          href="https://wa.me/6282211473928?text=Halo%20Admin%201%20Threefold%2026'Club%2C%20saya%20ingin%20konsultasi%20pesanan."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-between p-2.5 rounded-xl bg-obsidian border border-zinc-800 hover:border-emerald-500 transition-colors"
+        >
+          <div>
+            <p class="text-xs font-bold text-white">Admin 1 (Fast Response)</p>
+            <p class="text-[11px] text-zinc-400">+62 822-1147-3928</p>
+          </div>
+          <span class="px-2 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-[11px] font-bold">Chat</span>
+        </a>
+        <a
+          href="https://wa.me/6281222511369?text=Halo%20Admin%202%20Threefold%2026'Club%2C%20saya%20ingin%20konsultasi%20pesanan."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-between p-2.5 rounded-xl bg-obsidian border border-zinc-800 hover:border-emerald-500 transition-colors"
+        >
+          <div>
+            <p class="text-xs font-bold text-white">Admin 2 (Order &amp; Stok)</p>
+            <p class="text-[11px] text-zinc-400">+62 812-2251-1369</p>
+          </div>
+          <span class="px-2 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-[11px] font-bold">Chat</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Tombol Floating WA -->
+    <button
+      id="waFloatBtn"
+      type="button"
+      class="flex items-center gap-2.5 pl-4 pr-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg shadow-emerald-950/60 transition-transform hover:scale-105 focus:outline-none"
+      aria-label="Hubungi WhatsApp Threefold 26'Club"
+      aria-expanded="false"
+    >
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.01c0 1.76.46 3.48 1.34 4.99L2 22l5.15-1.35a9.97 9.97 0 004.88 1.27h.01c5.52 0 10.01-4.49 10.01-10.01S17.55 2 12.031 2zm5.83 14.17c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.19.11-1.92-.12-.45-.14-1.02-.34-1.76-.66-3.1-1.34-5.12-4.49-5.28-4.7-.15-.21-1.26-1.68-1.26-3.2 0-1.52.8-2.27 1.08-2.58.28-.31.62-.39.83-.39.21 0 .41.01.59.02.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.34.03.54-.1.21-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.21.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1 .31.15.52.23.59.36.08.13.08.75-.17 1.45z" /></svg>
+      <span class="hidden sm:inline text-xs font-bold uppercase tracking-wider">Chat Admin</span>
+    </button>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none space-y-2 w-[92vw] max-w-sm"></div>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    (() => {
+      'use strict';
+
+      /* =====================================================================
+         1. KONFIGURASI TOKO, LOGO RESMI & DATA ADMIN WHATSAPP
+         ===================================================================== */
+      const STORE_CONFIG = {
+        name: "Threefold 26'Club — Official Store",
+        logoFileName: 'IMG_1446_2_2.jpg',
+        logoCandidates: [
+          './IMG_1446_2_2.jpg',
+          './img/IMG_1446_2_2.jpg',
+          './logo-threefold.png',
+        ],
+        storageKey: 'threefold26club_cart_v4',
+        admins: {
+          1: { label: 'Admin 1', display: '+62 822-1147-3928', wa: '6282211473928' },
+          2: { label: 'Admin 2', display: '+62 812-2251-1369', wa: '6281222511369' },
+        },
+      };
+
+      const SIZES = ['S', 'M', 'L', 'XL', 'XXL'];
+
+      const COLOR_SWATCHES = {
+        Black:  { hex: '#141417', border: '#52525b', label: 'Black' },
+        White:  { hex: '#f4f4f5', border: '#a1a1aa', label: 'White' },
+        Grey:   { hex: '#71717a', border: '#a1a1aa', label: 'Grey' },
+        Navy:   { hex: '#1e293b', border: '#475569', label: 'Navy' },
+        Pink:   { hex: '#f472b6', border: '#f9a8d4', label: 'Pink' },
+        Maroon: { hex: '#7f1d1d', border: '#b91c1c', label: 'Maroon' },
+        Hitam:  { hex: '#141417', border: '#52525b', label: 'Hitam' },
+        Putih:  { hex: '#f4f4f5', border: '#a1a1aa', label: 'Putih' },
+      };
+
+      /* =====================================================================
+         2. DEFINISI TEMPLATE VARIAN PER KATEGORI
+         ===================================================================== */
+      const VARIANT_SETS = {
+        dtf: [
+          {
+            id: 'dtf-24s',
+            name: 'T-Shirt Cotton Combed 24s Premium Sablon DTF FILM',
+            shortLabel: 'Combed 24s • Boxy',
+            price: 149000,
+            colors: ['Black', 'White', 'Grey', 'Navy', 'Pink', 'Maroon'],
+            spec: 'Model T-Shirt Oversized Boxy • Cotton Combed 24s • Sablon Premium DTF FILM • Warna: Black, White, Grey, Navy, Pink, Maroon',
+          },
+          {
+            id: 'dtf-16s-builtup',
+            name: 'T-Shirt Heavyweight 16s Built Up Tebal Premium Sablon DTF FILM',
+            shortLabel: 'Heavy 16s Built Up • Boxy',
+            price: 199000,
+            colors: ['Black', 'White', 'Grey', 'Navy', 'Pink', 'Maroon'],
+            spec: 'Model T-Shirt Oversized Boxy • Heavyweight 16s Built Up Tebal (Tanpa Jahitan Samping) • Sablon Premium DTF FILM • Warna: Black, White, Grey, Navy, Pink, Maroon',
+          },
+        ],
+        longsleeve: [
+          {
+            id: 'ls-24s',
+            name: 'Knockout Long Sleeve — Cotton Combed 24s',
+            shortLabel: 'Combed 24s',
+            price: 199000,
+            colors: ['Hitam', 'Putih'],
+            spec: 'Long Sleeve • Cotton Combed 24s • Sablon Premium DTF • Tersedia warna Hitam dan Putih',
+          },
+        ],
+        reguler: [
+          {
+            id: 'reg-30s',
+            name: 'T-Shirt Cotton Combed 30s Premium (Model Reguler) Sablon DTF',
+            shortLabel: 'Combed 30s Reguler',
+            price: 110000,
+            colors: ['Black', 'White', 'Navy'],
+            spec: 'Model Reguler • Cotton Combed 30s Premium • Sablon DTF • Warna: Black, White, Navy',
+          },
+          {
+            id: 'reg-24s',
+            name: 'T-Shirt Cotton Combed 24s Premium (Model Reguler) Sablon DTF',
+            shortLabel: 'Combed 24s Reguler',
+            price: 130000,
+            colors: ['Black', 'White', 'Navy'],
+            spec: 'Model Reguler • Cotton Combed 24s Premium • Sablon DTF • Warna: Black, White, Navy',
+          },
+        ],
+      };
+
+      /* =====================================================================
+         3. DAFTAR 10 PRODUK & PEMETAAN FOTO LOKAL USER
+         ===================================================================== */
+      const PRODUCTS = [
+        {
+          id: 'p1',
+          name: 'Knockout Edition — Black Tee',
+          category: 'dtf',
+          categoryLabel: 'Premium Sablon DTF FILM',
+          garmentType: 'tshirt',
+          imageFile: 'BLACK_Knockout_4.jpeg',
+          defaultVariantId: 'dtf-24s',
+          defaultColor: 'Black',
+          graphicTag: 'KNOCKOUT',
+          description: "Model T-Shirt Oversized Boxy dengan grafis ikonik Knockout Edition menggunakan Sablon Premium DTF FILM berdetail tajam. Tersedia bahan Cotton Combed 24s dan Heavyweight 16s Built Up Tebal.",
+          variants: VARIANT_SETS.dtf,
+        },
+        {
+          id: 'p2',
+          name: 'Knockout Edition — Grey Tee',
+          category: 'dtf',
+          categoryLabel: 'Premium Sablon DTF FILM',
+          garmentType: 'tshirt',
+          imageFile: 'GREY_Kockout_4.jpeg',
+          defaultVariantId: 'dtf-24s',
+          defaultColor: 'Grey',
+          graphicTag: 'KNOCKOUT',
+          description: "Model T-Shirt Oversized Boxy warna Grey khas streetwear dengan cetakan Sablon Premium DTF FILM kontras. Tersedia pilihan bahan Cotton Combed 24s dan Heavyweight 16s Built Up Tebal.",
+          variants: VARIANT_SETS.dtf,
+        },
+        {
+          id: 'p3',
+          name: 'Knockout Edition — White Tee',
+          category: 'dtf',
+          categoryLabel: 'Premium Sablon DTF FILM',
+          garmentType: 'tshirt',
+          imageFile: 'WHITE_Knockout_2_3.jpeg',
+          defaultVariantId: 'dtf-24s',
+          defaultColor: 'White',
+          graphicTag: 'KNOCKOUT',
+          description: "Model T-Shirt Oversized Boxy serba putih dengan grafis Knockout tajam menggunakan Sablon Premium DTF FILM. Tersedia pilihan Cotton Combed 24s dan Heavyweight 16s Built Up Tebal.",
+          variants: VARIANT_SETS.dtf,
+        },
+        {
+          id: 'p4',
+          name: 'Supermoto Edition Tee',
+          category: 'dtf',
+          categoryLabel: 'Premium Sablon DTF FILM',
+          garmentType: 'tshirt',
+          imageFile: 'T-Shirt Supermoto_2.jpg',
+          defaultVariantId: 'dtf-16s-builtup',
+          defaultColor: 'Black',
+          graphicTag: 'SUPERMOTO',
+          description: "Edisi Supermoto berkarakter agresif dengan potongan T-Shirt Oversized Boxy dan Sablon Premium DTF FILM. Tersedia Cotton Combed 24s dan Heavyweight 16s Built Up Tebal.",
+          variants: VARIANT_SETS.dtf,
+        },
+        {
+          id: 'p5',
+          name: 'Street Graphic Mockup Tee',
+          category: 'dtf',
+          categoryLabel: 'Premium Sablon DTF FILM',
+          garmentType: 'tshirt',
+          imageFile: 'T-Shirt Mockup_2.png',
+          defaultVariantId: 'dtf-16s-builtup',
+          defaultColor: 'Black',
+          graphicTag: 'STREET 26',
+          description: "Desain grafis street khas Threefold 26'Club dengan model T-Shirt Oversized Boxy dan Sablon Premium DTF FILM. Tersedia Cotton Combed 24s dan Heavyweight 16s Built Up Tebal.",
+          variants: VARIANT_SETS.dtf,
+        },
+        {
+          id: 'p6',
+          name: 'Knockout Long Sleeve',
+          category: 'longsleeve',
+          categoryLabel: 'Long Sleeve',
+          garmentType: 'longsleeve',
+          imageFile: 'BLACK_KNOCKOUT_Crewneck_3.jpeg',
+          defaultVariantId: 'ls-24s',
+          defaultColor: 'Hitam',
+          graphicTag: 'KNOCKOUT LS',
+          description: "Knockout Long Sleeve berbahan Cotton Combed 24s yang lembut, nyaman dipakai harian maupun layering. Tersedia pilihan warna Hitam dan Putih.",
+          variants: VARIANT_SETS.longsleeve,
+        },
+        {
+          id: 'p7',
+          name: "Threefold 26'Club Series 01",
+          category: 'reguler',
+          categoryLabel: 'Kaos Reguler',
+          garmentType: 'tshirt',
+          imageFile: '1_3.jpeg',
+          defaultVariantId: 'reg-30s',
+          defaultColor: 'Black',
+          graphicTag: 'SERIES 01',
+          description: "Kaos Model Reguler Threefold 26'Club Series 01 dengan Sablon DTF presisi. Tersedia pilihan Cotton Combed 30s Premium dan Cotton Combed 24s Premium dalam warna Black, White, dan Navy.",
+          variants: VARIANT_SETS.reguler,
+        },
+        {
+          id: 'p8',
+          name: "Threefold 26'Club Series 02",
+          category: 'reguler',
+          categoryLabel: 'Kaos Reguler',
+          garmentType: 'tshirt',
+          imageFile: '2_3.jpeg',
+          defaultVariantId: 'reg-24s',
+          defaultColor: 'Black',
+          graphicTag: 'SERIES 02',
+          description: "Kaos Model Reguler Threefold 26'Club Series 02 dengan Sablon DTF presisi. Tersedia pilihan Cotton Combed 30s Premium dan Cotton Combed 24s Premium dalam warna Black, White, dan Navy.",
+          variants: VARIANT_SETS.reguler,
+        },
+        {
+          id: 'p9',
+          name: "Threefold 26'Club Series 03",
+          category: 'reguler',
+          categoryLabel: 'Kaos Reguler',
+          garmentType: 'tshirt',
+          imageFile: '3_3.jpg',
+          defaultVariantId: 'reg-24s',
+          defaultColor: 'White',
+          graphicTag: 'SERIES 03',
+          description: "Kaos Model Reguler Threefold 26'Club Series 03 dengan Sablon DTF presisi. Tersedia pilihan Cotton Combed 30s Premium dan Cotton Combed 24s Premium dalam warna Black, White, dan Navy.",
+          variants: VARIANT_SETS.reguler,
+        },
+        {
+          id: 'p10',
+          name: "Threefold 26'Club Series 04",
+          category: 'reguler',
+          categoryLabel: 'Kaos Reguler',
+          garmentType: 'tshirt',
+          imageFile: '4_3.jpeg',
+          defaultVariantId: 'reg-24s',
+          defaultColor: 'Black',
+          graphicTag: 'SERIES 04',
+          description: "Kaos Model Reguler Threefold 26'Club Series 04 dengan Sablon DTF presisi. Tersedia pilihan Cotton Combed 30s Premium dan Cotton Combed 24s Premium dalam warna Black, White, dan Navy.",
+          variants: VARIANT_SETS.reguler,
+        },
+      ];
+
+      /* =====================================================================
+         4. APPLICATION STATE
+         ===================================================================== */
+      const state = {
+        isAdminMode: false,
+        activeCategory: 'all',
+        searchQuery: '',
+        sortBy: 'featured',
+        localImageMap: {},
+        localLogoUrl: null,
+        cart: [],
+        modal: {
+          productId: null,
+          variantId: null,
+          color: null,
+          size: 'L',
+          qty: 1,
+        },
+      };
+
+      /* =====================================================================
+         5. UTILITY & ADMIN VISIBILITY HELPERS
+         ===================================================================== */
+      function formatRupiah(amount) {
+        return 'Rp ' + Number(amount || 0).toLocaleString('id-ID');
+      }
+
+      function getVariant(product, variantId) {
+        return product.variants.find((v) => v.id === variantId) || product.variants[0];
+      }
+
+      function getDefaultVariant(product) {
+        return getVariant(product, product.defaultVariantId);
+      }
+
+      function showToast(message, type = 'info') {
+        const container = document.getElementById('toastContainer');
+        if (!container) return;
+
+        const el = document.createElement('div');
+        const colorCls =
+          type === 'success'
+            ? 'bg-emerald-950/95 border-emerald-500/60 text-emerald-100'
+            : type === 'error'
+            ? 'bg-red-950/95 border-red-500/60 text-red-100'
+            : 'bg-elevated/95 border-accent/60 text-white';
+
+        el.className = `pointer-events-auto px-4 py-3 rounded-xl border shadow-xl text-xs sm:text-sm font-medium text-center transition-all duration-300 ${colorCls}`;
+        el.textContent = message;
+        container.appendChild(el);
+
+        setTimeout(() => {
+          el.classList.add('opacity-0', 'translate-y-2');
+          setTimeout(() => el.remove(), 300);
+        }, 2800);
+      }
+
+      function applyAdminVisibility() {
+        const adminBar = document.getElementById('adminMediaBar');
+        const modalUploadBox = document.getElementById('modalSinglePhotoBox');
+
+        if (adminBar) {
+          if (state.isAdminMode) {
+            adminBar.classList.remove('hidden');
+            adminBar.classList.add('flex');
+          } else {
+            adminBar.classList.add('hidden');
+            adminBar.classList.remove('flex');
+          }
+        }
+
+        if (modalUploadBox) {
+          if (state.isAdminMode) {
+            modalUploadBox.classList.remove('hidden');
+          } else {
+            modalUploadBox.classList.add('hidden');
+          }
+        }
+
+        updateLocalMediaStatusBadge();
+      }
+
+      function initAdminModeFromUrlAndGesture() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          if (params.get('admin') === '1') {
+            state.isAdminMode = true;
+          }
+        } catch (err) {
+          state.isAdminMode = false;
+        }
+
+        applyAdminVisibility();
+
+        // Rahasia pemilik toko: klik/tap logo header 5x dalam 2.5 detik untuk membuka/menyembunyikan panel upload
+        const logoTrigger = document.getElementById('brandLogoTrigger');
+        let tapCount = 0;
+        let tapTimer = null;
+
+        if (logoTrigger) {
+          logoTrigger.addEventListener('click', () => {
+            tapCount += 1;
+            clearTimeout(tapTimer);
+            tapTimer = setTimeout(() => {
+              tapCount = 0;
+            }, 2500);
+
+            if (tapCount >= 5) {
+              tapCount = 0;
+              state.isAdminMode = !state.isAdminMode;
+              applyAdminVisibility();
+              showToast(
+                state.isAdminMode
+                  ? 'Mode Admin aktif: tombol upload tampil.'
+                  : 'Mode Admin disembunyikan dari tampilan.',
+                'info'
+              );
+            }
+          });
+        }
+      }
+
+      function updateLocalMediaStatusBadge() {
+        const statusEl = document.getElementById('localPhotoStatus');
+        if (!statusEl) return;
+
+        if (!state.isAdminMode) {
+          statusEl.classList.add('hidden');
+          return;
+        }
+
+        const knownCount = new Set(PRODUCTS.map((p) => p.imageFile.toLowerCase())).size;
+        const loadedProducts = Object.keys(state.localImageMap).length;
+        const hasLogo = Boolean(state.localLogoUrl);
+
+        if (loadedProducts === 0 && !hasLogo) {
+          statusEl.classList.add('hidden');
+          return;
+        }
+
+        const parts = [];
+        if (hasLogo) parts.push('Logo aktif');
+        if (loadedProducts > 0) parts.push(`${loadedProducts}/${knownCount} foto produk aktif`);
+
+        statusEl.textContent = parts.join(' • ');
+        statusEl.classList.remove('hidden');
+      }
+
+      /* =====================================================================
+         6. SISTEM LOGO ASLI USER (MODE CROP IKON SIMBOL + FALLBACK MONOGRAM T26)
+         ===================================================================== */
+      function createFallbackMonogramT26SVG() {
+        return `
+          <svg class="w-full h-full p-1.5 select-none" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Monogram T26 Threefold 26'Club">
+            <rect x="3" y="3" width="58" height="58" rx="10" fill="#09090b" stroke="#f59e0b" stroke-width="2" />
+            <path d="M15 16H49V23H36V36H28V23H15V16Z" fill="#ffffff" />
+            <text x="32" y="51" text-anchor="middle" fill="#f59e0b" font-family="Oswald, sans-serif" font-weight="700" font-size="14" letter-spacing="2">26</text>
+          </svg>
+        `;
+      }
+
+      function updateDynamicFavicon(srcUrl) {
+        const fav = document.getElementById('dynamicFavicon');
+        if (!fav || !srcUrl) return;
+        fav.href = srcUrl;
+      }
+
+      function mountBrandLogos() {
+        const slots = document.querySelectorAll('.brand-logo-slot');
+        if (!slots.length) return;
+
+        const candidates = state.localLogoUrl
+          ? [state.localLogoUrl]
+          : [...STORE_CONFIG.logoCandidates];
+
+        if (state.localLogoUrl) {
+          updateDynamicFavicon(state.localLogoUrl);
+        }
+
+        slots.forEach((slot) => {
+          slot.innerHTML = '';
+
+          const img = document.createElement('img');
+          img.alt = "Logo Threefold 26'Club";
+          img.className = 'brand-logo-img w-full h-full object-cover object-[50%_24%] scale-[1.42] mix-blend-lighten transition-transform duration-300 group-hover:scale-[1.48]';
+
+          let idx = 0;
+
+          img.onload = () => {
+            updateDynamicFavicon(candidates[idx]);
+          };
+
+          img.onerror = () => {
+            idx += 1;
+            if (idx < candidates.length) {
+              img.src = candidates[idx];
+            } else {
+              img.remove();
+              slot.innerHTML = createFallbackMonogramT26SVG();
+            }
+          };
+
+          img.src = candidates[0];
+          slot.appendChild(img);
+        });
+      }
+
+      function setLocalLogoFile(file) {
+        if (!file) return;
+        try {
+          if (state.localLogoUrl) {
+            URL.revokeObjectURL(state.localLogoUrl);
+          }
+          state.localLogoUrl = URL.createObjectURL(file);
+          mountBrandLogos();
+          updateLocalMediaStatusBadge();
+        } catch (err) {
+          console.error('Gagal memuat logo lokal:', err);
+          showToast('Terjadi kesalahan saat membaca file logo.', 'error');
+        }
+      }
+
+      /* =====================================================================
+         7. FALLBACK SVG STREETWEAR PRODUK (TANPA ICON GAMBAR RUSAK)
+         ===================================================================== */
+      function createFallbackGarmentSVG(product, colorName) {
+        const isLongSleeve = product.garmentType === 'longsleeve';
+        const paletteMap = {
+          Black:  { body: '#18181b', stroke: '#3f3f46', inner: '#09090b', ink: '#f59e0b', subInk: '#e4e4e7' },
+          Hitam:  { body: '#18181b', stroke: '#3f3f46', inner: '#09090b', ink: '#f59e0b', subInk: '#e4e4e7' },
+          White:  { body: '#f4f4f5', stroke: '#a1a1aa', inner: '#d4d4d8', ink: '#09090b', subInk: '#52525b' },
+          Putih:  { body: '#f4f4f5', stroke: '#a1a1aa', inner: '#d4d4d8', ink: '#09090b', subInk: '#52525b' },
+          Grey:   { body: '#52525b', stroke: '#71717a', inner: '#3f3f46', ink: '#fbbf24', subInk: '#fafafa' },
+          Navy:   { body: '#1e293b', stroke: '#475569', inner: '#0f172a', ink: '#f59e0b', subInk: '#f1f5f9' },
+          Pink:   { body: '#f472b6', stroke: '#f9a8d4', inner: '#db2777', ink: '#09090b', subInk: '#ffffff' },
+          Maroon: { body: '#7f1d1d', stroke: '#b91c1c', inner: '#450a0a', ink: '#fbbf24', subInk: '#fef2f2' },
+        };
+        const palette = paletteMap[colorName] || paletteMap.Black;
+
+        const silhouette = isLongSleeve
+          ? `
+            <!-- Siluet Long Sleeve -->
+            <path d="M98 60 L66 72 L30 160 L54 172 L78 118 L78 260 L202 260 L202 118 L226 172 L250 160 L214 72 L182 60 Q140 84 98 60 Z"
+                  fill="${palette.body}" stroke="${palette.stroke}" stroke-width="3" stroke-linejoin="round" />
+            <path d="M98 60 Q140 84 182 60 Q140 72 98 60 Z" fill="${palette.inner}" stroke="${palette.stroke}" stroke-width="2" />
+            <path d="M30 160 L54 172 L58 163 L34 151 Z" fill="${palette.inner}" />
+            <path d="M250 160 L226 172 L222 163 L246 151 Z" fill="${palette.inner}" />
+          `
+          : `
+            <!-- Siluet T-Shirt Streetwear -->
+            <path d="M100 58 L64 72 L38 118 L66 134 L82 108 L82 260 L198 260 L198 108 L214 134 L242 118 L216 72 L180 58 Q140 80 100 58 Z"
+                  fill="${palette.body}" stroke="${palette.stroke}" stroke-width="3" stroke-linejoin="round" />
+            <path d="M100 58 Q140 80 180 58 Q140 69 100 58 Z" fill="${palette.inner}" stroke="${palette.stroke}" stroke-width="2" />
+          `;
+
+        return `
+          <svg class="w-full h-full p-5 select-none" viewBox="0 0 280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${product.name}">
+            <defs>
+              <pattern id="grid-${product.id}" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#27272a" stroke-width="0.6" />
+              </pattern>
+            </defs>
+            <rect width="280" height="320" fill="url(#grid-${product.id})" opacity="0.55" />
+            ${silhouette}
+            <rect x="102" y="114" width="76" height="4" rx="2" fill="${palette.ink}" />
+            <text x="140" y="140" text-anchor="middle" fill="${palette.subInk}" font-family="Oswald, sans-serif" font-weight="700" font-size="16" letter-spacing="1.5">THREEFOLD</text>
+            <text x="140" y="159" text-anchor="middle" fill="${palette.ink}" font-family="Oswald, sans-serif" font-weight="700" font-size="14" letter-spacing="2">26'CLUB</text>
+            <rect x="108" y="170" width="64" height="18" rx="4" fill="${palette.inner}" stroke="${palette.ink}" stroke-width="1" />
+            <text x="140" y="182" text-anchor="middle" fill="${palette.subInk}" font-family="Inter, sans-serif" font-weight="700" font-size="8.5" letter-spacing="1.2">${product.graphicTag}</text>
+            <text x="140" y="294" text-anchor="middle" fill="#71717a" font-family="Inter, sans-serif" font-size="9.5">${product.name}</text>
+          </svg>
+        `;
+      }
+
+      function mountProductMedia(container, product, colorOverride) {
+        const displayColor = colorOverride || product.defaultColor;
+        const lowerFile = product.imageFile.toLowerCase();
+        const uploadedUrl = state.localImageMap[lowerFile];
+
+        container.innerHTML = '';
+
+        const fallbackDiv = document.createElement('div');
+        fallbackDiv.className = 'w-full h-full flex items-center justify-center bg-obsidian';
+        fallbackDiv.innerHTML = createFallbackGarmentSVG(product, displayColor);
+
+        const img = document.createElement('img');
+        img.alt = product.name;
+        img.className = 'w-full h-full object-cover transition-transform duration-500 group-hover:scale-105';
+        img.loading = 'lazy';
+
+        if (uploadedUrl) {
+          img.src = uploadedUrl;
+          img.onerror = () => {
+            img.remove();
+            container.appendChild(fallbackDiv);
+          };
+          container.appendChild(img);
+          return;
+        }
+
+        let stage = 0;
+        img.src = `./${encodeURI(product.imageFile)}`;
+        img.onerror = () => {
+          if (stage === 0) {
+            stage = 1;
+            img.src = `./img/${encodeURI(product.imageFile)}`;
+          } else {
+            img.remove();
+            container.appendChild(fallbackDiv);
+          }
+        };
+
+        container.appendChild(img);
+      }
+
+      /* =====================================================================
+         8. RENDER ETALASE PRODUK
+         ===================================================================== */
+      function getFilteredProducts() {
+        const q = state.searchQuery.trim().toLowerCase();
+
+        let list = PRODUCTS.filter((p) => {
+          const matchCat = state.activeCategory === 'all' || p.category === state.activeCategory;
+          if (!matchCat) return false;
+
+          if (!q) return true;
+          const variantText = p.variants.map((v) => `${v.name} ${v.spec}`).join(' ').toLowerCase();
+          return (
+            p.name.toLowerCase().includes(q) ||
+            p.categoryLabel.toLowerCase().includes(q) ||
+            p.description.toLowerCase().includes(q) ||
+            variantText.includes(q)
+          );
+        });
+
+        if (state.sortBy === 'price-asc') {
+          list = [...list].sort((a, b) => getDefaultVariant(a).price - getDefaultVariant(b).price);
+        } else if (state.sortBy === 'price-desc') {
+          list = [...list].sort((a, b) => getDefaultVariant(b).price - getDefaultVariant(a).price);
+        }
+
+        return list;
+      }
+
+      function renderProducts() {
+        const grid = document.getElementById('productGrid');
+        const emptyState = document.getElementById('emptyState');
+        if (!grid || !emptyState) return;
+
+        const items = getFilteredProducts();
+        grid.innerHTML = '';
+
+        if (items.length === 0) {
+          emptyState.classList.remove('hidden');
+          return;
+        }
+        emptyState.classList.add('hidden');
+
+        items.forEach((product) => {
+          const defVar = getDefaultVariant(product);
+          const minPrice = Math.min(...product.variants.map((v) => v.price));
+          const maxPrice = Math.max(...product.variants.map((v) => v.price));
+          const allColors = [...new Set(product.variants.flatMap((v) => v.colors))];
+
+          const card = document.createElement('article');
+          card.className = 'group rounded-2xl bg-surface border border-zinc-800 hover:border-zinc-600 overflow-hidden flex flex-col justify-between transition-all duration-300';
+
+          // Media Wrapper
+          const mediaWrap = document.createElement('div');
+          mediaWrap.className = 'relative aspect-[4/5] w-full bg-obsidian overflow-hidden cursor-pointer';
+          mediaWrap.addEventListener('click', () => openProductModal(product.id));
+
+          const imgHost = document.createElement('div');
+          imgHost.className = 'w-full h-full';
+          mountProductMedia(imgHost, product, product.defaultColor);
+          mediaWrap.appendChild(imgHost);
+
+          // Badge Kategori & Bahan di atas foto
+          const badgeOverlay = document.createElement('div');
+          badgeOverlay.className = 'absolute top-3 left-3 right-3 flex items-start justify-between gap-2 pointer-events-none';
+          const catBadgeColor =
+            product.category === 'dtf'
+              ? 'bg-accent text-obsidian'
+              : product.category === 'longsleeve'
+              ? 'bg-streetred text-white'
+              : 'bg-zinc-200 text-obsidian';
+
+          const catBadgeText =
+            product.category === 'dtf'
+              ? 'DTF FILM • Boxy'
+              : product.category === 'longsleeve'
+              ? 'Long Sleeve'
+              : 'Model Reguler';
+
+          badgeOverlay.innerHTML = `
+            <span class="px-2.5 py-1 rounded-lg text-[10px] font-bold uppercase tracking-wider shadow ${catBadgeColor}">
+              ${catBadgeText}
+            </span>
+            <span class="px-2.5 py-1 rounded-lg text-[10px] font-semibold bg-obsidian/85 backdrop-blur-sm text-zinc-200 border border-zinc-700/80">
+              ${defVar.shortLabel}
+            </span>
+          `;
+          mediaWrap.appendChild(badgeOverlay);
+
+          // Card Body
+          const body = document.createElement('div');
+          body.className = 'p-4 flex-1 flex flex-col justify-between gap-3';
+
+          const colorDotsHtml = allColors
+            .map((c) => {
+              const sw = COLOR_SWATCHES[c] || { hex: '#3f3f46', border: '#71717a', label: c };
+              const activeRing = c === product.defaultColor ? 'ring-2 ring-accent ring-offset-2 ring-offset-surface' : '';
+              return `<span title="${sw.label}" class="w-4 h-4 rounded-full border ${activeRing}" style="background-color:${sw.hex}; border-color:${sw.border};"></span>`;
+            })
+            .join('');
+
+          body.innerHTML = `
+            <div>
+              <p class="text-[11px] font-medium uppercase tracking-wider text-zinc-500">${product.categoryLabel}</p>
+              <h3 class="font-display text-lg font-bold uppercase text-white mt-0.5 leading-snug group-hover:text-accent transition-colors cursor-pointer">${product.name}</h3>
+              <div class="mt-2 flex items-baseline justify-between gap-2">
+                <span class="font-display text-xl font-bold text-white">${formatRupiah(defVar.price)}</span>
+                <span class="text-[11px] text-zinc-500">${minPrice !== maxPrice ? `${formatRupiah(minPrice)} – ${formatRupiah(maxPrice)}` : ''}</span>
+              </div>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t border-zinc-800/80">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5 flex-wrap">${colorDotsHtml}</div>
+                <span class="text-[11px] text-zinc-400 shrink-0">${product.variants.length} opsi bahan</span>
+              </div>
+
+              <button type="button" class="open-modal-btn w-full py-2.5 rounded-xl bg-elevated hover:bg-white hover:text-obsidian border border-zinc-700 hover:border-white text-white text-xs font-bold uppercase tracking-wider transition-colors">
+                Pilih Varian &amp; Beli
+              </button>
+            </div>
+          `;
+
+          body.querySelector('h3').addEventListener('click', () => openProductModal(product.id));
+          body.querySelector('.open-modal-btn').addEventListener('click', () => openProductModal(product.id));
+
+          card.appendChild(mediaWrap);
+          card.appendChild(body);
+          grid.appendChild(card);
+        });
+      }
+
+      function updateCategoryTabsUI() {
+        document.querySelectorAll('.cat-tab').forEach((btn) => {
+          const isActive = btn.dataset.cat === state.activeCategory;
+          if (isActive) {
+            btn.className = 'cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-white text-obsidian';
+          } else {
+            btn.className = 'cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-elevated text-zinc-300 hover:text-white border border-zinc-800';
+          }
+        });
+      }
+
+      /* =====================================================================
+         9. UPLOAD FOTO PRODUK & LOGO LOKAL (MODE ADMIN)
+         ===================================================================== */
+      function normalizeBaseName(filename) {
+        return filename.toLowerCase().replace(/\.[^/.]+$/, '').replace(/[^a-z0-9]/g, '');
+      }
+
+      function handleLocalPhotoAndLogoUpload(event) {
+        const files = Array.from(event.target.files || []);
+        if (files.length === 0) return;
+
+        const exactMap = new Map();
+        const fuzzyMap = new Map();
+        PRODUCTS.forEach((p) => {
+          exactMap.set(p.imageFile.toLowerCase(), p.imageFile.toLowerCase());
+          fuzzyMap.set(normalizeBaseName(p.imageFile), p.imageFile.toLowerCase());
+        });
+
+        const officialLogoKey = STORE_CONFIG.logoFileName.toLowerCase();
+        const officialLogoFuzzy = normalizeBaseName(STORE_CONFIG.logoFileName);
+
+        let matchedProducts = 0;
+        let matchedLogo = false;
+
+        try {
+          files.forEach((file) => {
+            const key = file.name.toLowerCase();
+            const fuzzy = normalizeBaseName(file.name);
+
+            if (key === officialLogoKey || fuzzy === officialLogoFuzzy || fuzzy.includes('img1446') || fuzzy.includes('logo')) {
+              setLocalLogoFile(file);
+              matchedLogo = true;
+            } else if (exactMap.has(key) || fuzzyMap.has(fuzzy)) {
+              const targetKey = exactMap.get(key) || fuzzyMap.get(fuzzy);
+              if (state.localImageMap[targetKey]) {
+                URL.revokeObjectURL(state.localImageMap[targetKey]);
+              }
+              state.localImageMap[targetKey] = URL.createObjectURL(file);
+              matchedProducts += 1;
+            }
+          });
+
+          updateLocalMediaStatusBadge();
+
+          if (matchedProducts > 0) {
+            renderProducts();
+            renderCart();
+            if (state.modal.productId) {
+              renderModalContent();
+            }
+          }
+
+          if (matchedLogo && matchedProducts > 0) {
+            showToast(`Logo toko & ${matchedProducts} foto produk berhasil dimuat!`, 'success');
+          } else if (matchedLogo) {
+            showToast(`Logo resmi (${STORE_CONFIG.logoFileName}) berhasil diterapkan!`, 'success');
+          } else if (matchedProducts > 0) {
+            showToast(`${matchedProducts} foto produk berhasil dimuat ke etalase!`, 'success');
+          } else {
+            showToast('Nama file belum cocok otomatis.', 'error');
+          }
+        } catch (err) {
+          console.error('Gagal memuat media lokal:', err);
+          showToast('Gagal memproses file lokal.', 'error');
+        }
+
+        event.target.value = '';
+      }
+
+      function handleCustomLogoUpload(event) {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+
+        setLocalLogoFile(file);
+        showToast(`Logo "${file.name}" berhasil diterapkan!`, 'success');
+        event.target.value = '';
+      }
+
+      function handleSingleProductPhotoUpload(event) {
+        const file = event.target.files && event.target.files[0];
+        const product = PRODUCTS.find((p) => p.id === state.modal.productId);
+        if (!file || !product) return;
+
+        const targetKey = product.imageFile.toLowerCase();
+        if (state.localImageMap[targetKey]) {
+          URL.revokeObjectURL(state.localImageMap[targetKey]);
+        }
+        state.localImageMap[targetKey] = URL.createObjectURL(file);
+
+        updateLocalMediaStatusBadge();
+        renderProducts();
+        renderCart();
+        renderModalContent();
+        showToast(`Foto untuk ${product.name} berhasil diperbarui!`, 'success');
+        event.target.value = '';
+      }
+
+      /* =====================================================================
+         10. MODAL DETAIL PRODUK (QUICK VIEW)
+         ===================================================================== */
+      function openProductModal(productId) {
+        const product = PRODUCTS.find((p) => p.id === productId);
+        if (!product) return;
+
+        const defVar = getDefaultVariant(product);
+        const initialColor = defVar.colors.includes(product.defaultColor)
+          ? product.defaultColor
+          : defVar.colors[0];
+
+        state.modal = {
+          productId: product.id,
+          variantId: defVar.id,
+          color: initialColor,
+          size: 'L',
+          qty: 1,
+        };
+
+        renderModalContent();
+
+        const modalEl = document.getElementById('productModal');
+        modalEl.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      }
+
+      function closeProductModal() {
+        const modalEl = document.getElementById('productModal');
+        modalEl.classList.add('hidden');
+        state.modal.productId = null;
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      function renderModalContent() {
+        const product = PRODUCTS.find((p) => p.id === state.modal.productId);
+        if (!product) return;
+
+        const variant = getVariant(product, state.modal.variantId);
+        if (!variant.colors.includes(state.modal.color)) {
+          state.modal.color = variant.colors[0];
+        }
+
+        const imageBox = document.getElementById('modalImageBox');
+        mountProductMedia(imageBox, product, state.modal.color);
+
+        document.getElementById('modalCategoryBadge').textContent = product.categoryLabel;
+        document.getElementById('modalTitle').textContent = product.name;
+        document.getElementById('modalPrice').textContent = formatRupiah(variant.price);
+        document.getElementById('modalVariantSpec').textContent = variant.spec;
+        document.getElementById('modalDesc').textContent = product.description;
+
+        // Render Varian Bahan
+        const variantContainer = document.getElementById('modalVariantOptions');
+        variantContainer.innerHTML = '';
+        product.variants.forEach((v) => {
+          const isSelected = v.id === variant.id;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = isSelected
+            ? 'w-full text-left p-3 rounded-xl border border-accent bg-accent/10 transition-colors flex items-center justify-between gap-3'
+            : 'w-full text-left p-3 rounded-xl border border-zinc-800 bg-obsidian hover:border-zinc-600 transition-colors flex items-center justify-between gap-3';
+
+          btn.innerHTML = `
+            <div>
+              <span class="block text-xs sm:text-sm font-semibold ${isSelected ? 'text-white' : 'text-zinc-300'}">${v.name}</span>
+              <span class="block text-[11px] text-zinc-400 mt-0.5">Warna tersedia: ${v.colors.join(', ')}</span>
+            </div>
+            <span class="font-display text-sm sm:text-base font-bold ${isSelected ? 'text-accent' : 'text-zinc-200'} whitespace-nowrap">${formatRupiah(v.price)}</span>
+          `;
+
+          btn.addEventListener('click', () => {
+            state.modal.variantId = v.id;
+            if (!v.colors.includes(state.modal.color)) {
+              state.modal.color = v.colors[0];
+            }
+            renderModalContent();
+          });
+          variantContainer.appendChild(btn);
+        });
+
+        // Render Warna
+        document.getElementById('modalSelectedColorLabel').textContent = state.modal.color;
+        const colorContainer = document.getElementById('modalColorOptions');
+        colorContainer.innerHTML = '';
+        variant.colors.forEach((c) => {
+          const sw = COLOR_SWATCHES[c] || { hex: '#27272a', border: '#71717a', label: c };
+          const isSelected = c === state.modal.color;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = isSelected
+            ? 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-accent bg-accent/10 text-white text-xs font-semibold'
+            : 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-zinc-800 bg-obsidian text-zinc-300 hover:border-zinc-600 text-xs font-semibold';
+
+          btn.innerHTML = `
+            <span class="w-3.5 h-3.5 rounded-full border" style="background-color:${sw.hex}; border-color:${sw.border};"></span>
+            <span>${sw.label}</span>
+          `;
+          btn.addEventListener('click', () => {
+            state.modal.color = c;
+            renderModalContent();
+          });
+          colorContainer.appendChild(btn);
+        });
+
+        // Render Ukuran
+        const sizeContainer = document.getElementById('modalSizeOptions');
+        sizeContainer.innerHTML = '';
+        SIZES.forEach((sz) => {
+          const isSelected = sz === state.modal.size;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = sz;
+          btn.className = isSelected
+            ? 'py-2 rounded-xl border border-accent bg-accent text-obsidian font-bold text-xs sm:text-sm transition-colors'
+            : 'py-2 rounded-xl border border-zinc-800 bg-obsidian text-zinc-300 hover:border-zinc-500 font-semibold text-xs sm:text-sm transition-colors';
+          btn.addEventListener('click', () => {
+            state.modal.size = sz;
+            renderModalContent();
+          });
+          sizeContainer.appendChild(btn);
+        });
+
+        document.getElementById('modalQtyValue').textContent = state.modal.qty;
+      }
+
+      /* =====================================================================
+         11. KERANJANG BELANJA & LOCALSTORAGE
+         ===================================================================== */
+      function loadCart() {
+        try {
+          const raw = localStorage.getItem(STORE_CONFIG.storageKey);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) state.cart = parsed;
+          }
+        } catch (err) {
+          console.error('Gagal memuat keranjang:', err);
+          state.cart = [];
+        }
+      }
+
+      function saveCart() {
+        try {
+          localStorage.setItem(STORE_CONFIG.storageKey, JSON.stringify(state.cart));
+        } catch (err) {
+          console.error('Gagal menyimpan keranjang:', err);
+        }
+      }
+
+      function addToCartFromModal() {
+        const product = PRODUCTS.find((p) => p.id === state.modal.productId);
+        if (!product) return;
+
+        const variant = getVariant(product, state.modal.variantId);
+        const key = `${product.id}__${variant.id}__${state.modal.color}__${state.modal.size}`;
+
+        const existing = state.cart.find((item) => item.key === key);
+        if (existing) {
+          existing.qty += state.modal.qty;
+        } else {
+          state.cart.push({
+            key,
+            productId: product.id,
+            name: product.name,
+            variantId: variant.id,
+            variantName: variant.name,
+            price: variant.price,
+            color: state.modal.color,
+            size: state.modal.size,
+            qty: state.modal.qty,
+            imageFile: product.imageFile,
+          });
+        }
+
+        saveCart();
+        renderCart();
+        closeProductModal();
+        openCartDrawer();
+        showToast(`${product.name} ditambahkan ke keranjang.`, 'success');
+      }
+
+      function updateCartItemQty(key, delta) {
+        const idx = state.cart.findIndex((i) => i.key === key);
+        if (idx === -1) return;
+
+        state.cart[idx].qty += delta;
+        if (state.cart[idx].qty <= 0) {
+          state.cart.splice(idx, 1);
+        }
+        saveCart();
+        renderCart();
+      }
+
+      function removeCartItem(key) {
+        state.cart = state.cart.filter((i) => i.key !== key);
+        saveCart();
+        renderCart();
+      }
+
+      function calculateTotals() {
+        const subtotal = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        const total = subtotal;
+        const totalQty = state.cart.reduce((sum, item) => sum + item.qty, 0);
+        return { subtotal, total, totalQty };
+      }
+
+      function renderCart() {
+        const { subtotal, total, totalQty } = calculateTotals();
+
+        document.getElementById('cartBadge').textContent = totalQty;
+        document.getElementById('cartHeaderCount').textContent = `${totalQty} item dipilih`;
+        document.getElementById('cartSubtotal').textContent = formatRupiah(subtotal);
+        document.getElementById('cartTotal').textContent = formatRupiah(total);
+
+        const container = document.getElementById('cartItemsContainer');
+        container.innerHTML = '';
+
+        if (state.cart.length === 0) {
+          container.innerHTML = `
+            <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+              <div class="w-14 h-14 rounded-2xl bg-obsidian border border-zinc-800 flex items-center justify-center text-zinc-500 mb-3">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l-1 13H7L6 7z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 7V5a3 3 0 016 0v2" />
+                </svg>
+              </div>
+              <p class="font-display text-lg font-bold uppercase text-white">Keranjang Masih Kosong</p>
+              <p class="text-xs text-zinc-400 mt-1">Pilih T-Shirt Oversized Boxy DTF FILM, Knockout Long Sleeve, atau Kaos Reguler dari etalase.</p>
+            </div>
+          `;
+          return;
+        }
+
+        state.cart.forEach((item) => {
+          const product = PRODUCTS.find((p) => p.id === item.productId);
+          const row = document.createElement('div');
+          row.className = 'p-3.5 rounded-2xl bg-obsidian border border-zinc-800 flex gap-3';
+
+          const thumb = document.createElement('div');
+          thumb.className = 'w-16 h-20 rounded-xl overflow-hidden bg-surface border border-zinc-800 shrink-0';
+          if (product) {
+            mountProductMedia(thumb, product, item.color);
+          }
+
+          const info = document.createElement('div');
+          info.className = 'flex-1 min-w-0 flex flex-col justify-between';
+          info.innerHTML = `
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <h4 class="text-xs sm:text-sm font-bold text-white truncate">${item.name}</h4>
+                <p class="text-[11px] text-zinc-400 truncate">${item.variantName}</p>
+                <p class="text-[11px] text-accent font-medium mt-0.5">${item.color} • Size ${item.size}</p>
+              </div>
+              <button type="button" class="remove-item-btn text-zinc-500 hover:text-streetred p-1" aria-label="Hapus item">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+              </button>
+            </div>
+            <div class="flex items-center justify-between mt-2">
+              <span class="font-display text-sm font-bold text-white">${formatRupiah(item.price * item.qty)}</span>
+              <div class="flex items-center gap-2 bg-surface border border-zinc-800 rounded-lg px-1.5 py-0.5">
+                <button type="button" class="qty-minus w-6 h-6 text-zinc-300 hover:text-white font-bold">−</button>
+                <span class="text-xs font-bold text-white min-w-[16px] text-center">${item.qty}</span>
+                <button type="button" class="qty-plus w-6 h-6 text-zinc-300 hover:text-white font-bold">+</button>
+              </div>
+            </div>
+          `;
+
+          info.querySelector('.remove-item-btn').addEventListener('click', () => removeCartItem(item.key));
+          info.querySelector('.qty-minus').addEventListener('click', () => updateCartItemQty(item.key, -1));
+          info.querySelector('.qty-plus').addEventListener('click', () => updateCartItemQty(item.key, 1));
+
+          row.appendChild(thumb);
+          row.appendChild(info);
+          container.appendChild(row);
+        });
+      }
+
+      function openCartDrawer() {
+        document.getElementById('cartDrawer').classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      }
+
+      function closeCartDrawer() {
+        document.getElementById('cartDrawer').classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      /* =====================================================================
+         12. FORMATTER PESAN WHATSAPP (DUAL ADMIN)
+         ===================================================================== */
+      function checkoutCartViaWhatsApp(adminId) {
+        if (state.cart.length === 0) {
+          showToast('Keranjang masih kosong. Tambahkan produk terlebih dahulu.', 'error');
+          return;
+        }
+
+        const admin = STORE_CONFIG.admins[adminId];
+        if (!admin) return;
+
+        const { total } = calculateTotals();
+        const buyerName = document.getElementById('buyerName').value.trim();
+        const buyerAddress = document.getElementById('buyerAddress').value.trim();
+
+        const lines = [
+          `Halo ${admin.label} *Threefold 26'Club — Official Store*,`,
+          `Saya ingin melakukan pemesanan dengan rincian berikut:`,
+          ``,
+          `*DAFTAR PESANAN:*`,
+        ];
+
+        state.cart.forEach((item, i) => {
+          lines.push(
+            `${i + 1}. *${item.name}*`,
+            `   • Varian: ${item.variantName}`,
+            `   • Warna / Size: ${item.color} / ${item.size}`,
+            `   • Qty: ${item.qty} × ${formatRupiah(item.price)} = ${formatRupiah(item.price * item.qty)}`
+          );
+        });
+
+        lines.push(``, `*RINGKASAN PEMBAYARAN:*`);
+        lines.push(`• *Total Bayar: ${formatRupiah(total)}*`);
+
+        if (buyerName || buyerAddress) {
+          lines.push(``, `*DATA PENGIRIMAN:*`);
+          if (buyerName) lines.push(`• Nama: ${buyerName}`);
+          if (buyerAddress) lines.push(`• Alamat: ${buyerAddress}`);
+        }
+
+        lines.push(``, `Mohon konfirmasi ketersediaan stok & ongkir. Terima kasih!`);
+
+        const url = `https://wa.me/${admin.wa}?text=${encodeURIComponent(lines.join('\n'))}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
+      function directOrderModalViaWhatsApp(adminId) {
+        const product = PRODUCTS.find((p) => p.id === state.modal.productId);
+        const admin = STORE_CONFIG.admins[adminId];
+        if (!product || !admin) return;
+
+        const variant = getVariant(product, state.modal.variantId);
+        const total = variant.price * state.modal.qty;
+
+        const lines = [
+          `Halo ${admin.label} *Threefold 26'Club — Official Store*,`,
+          `Saya ingin pesan langsung produk berikut:`,
+          ``,
+          `• Produk: *${product.name}*`,
+          `• Varian Bahan: ${variant.name}`,
+          `• Warna: ${state.modal.color}`,
+          `• Ukuran: ${state.modal.size}`,
+          `• Jumlah: ${state.modal.qty} pcs`,
+          `• Total: *${formatRupiah(total)}*`,
+          ``,
+          `Apakah stok tersedia? Terima kasih.`,
+        ];
+
+        const url = `https://wa.me/${admin.wa}?text=${encodeURIComponent(lines.join('\n'))}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
+      /* =====================================================================
+         13. KALKULATOR UKURAN INTERAKTIF
+         ===================================================================== */
+      function calculateRecommendedSize(height, weight, fitPref) {
+        let score = 0;
+        if (weight < 55 && height < 166) score = 0;
+        else if (weight < 65 && height < 173) score = 1;
+        else if (weight < 76 && height < 180) score = 2;
+        else if (weight < 88 && height < 186) score = 3;
+        else score = 4;
+
+        if (weight >= 88) score = Math.max(score, 4);
+        else if (weight >= 76) score = Math.max(score, 3);
+        else if (weight >= 65) score = Math.max(score, 2);
+
+        if (fitPref === 'oversized') {
+          score = Math.min(4, score + 1);
+        }
+
+        const size = SIZES[score];
+        const fitLabel = fitPref === 'oversized' ? 'Oversized Boxy' : 'Model Reguler';
+        return {
+          size,
+          desc: `Ideal untuk postur ${height} cm / ${weight} kg dengan potongan ${fitLabel}.`,
+        };
+      }
+
+      /* =====================================================================
+         14. BINDING EVENT LISTENERS & INISIALISASI
+         ===================================================================== */
+      function initEvents() {
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+
+        // Header Search Button -> Scroll ke Etalase & Fokus Search
+        document.getElementById('headerSearchBtn').addEventListener('click', () => {
+          document.getElementById('etalase').scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => document.getElementById('searchInput').focus(), 400);
+        });
+
+        // Category Tabs
+        document.querySelectorAll('.cat-tab').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.activeCategory = btn.dataset.cat;
+            updateCategoryTabsUI();
+            renderProducts();
+          });
+        });
+
+        // Quick Category Buttons (Hero & Daftar Harga)
+        document.querySelectorAll('[data-quick-cat]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.activeCategory = btn.dataset.quickCat;
+            updateCategoryTabsUI();
+            renderProducts();
+            document.getElementById('etalase').scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+
+        // Search & Sort
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+          state.searchQuery = e.target.value;
+          renderProducts();
+        });
+
+        document.getElementById('sortSelect').addEventListener('change', (e) => {
+          state.sortBy = e.target.value;
+          renderProducts();
+        });
+
+        document.getElementById('resetFilterBtn').addEventListener('click', () => {
+          state.activeCategory = 'all';
+          state.searchQuery = '';
+          state.sortBy = 'featured';
+          document.getElementById('searchInput').value = '';
+          document.getElementById('sortSelect').value = 'featured';
+          updateCategoryTabsUI();
+          renderProducts();
+        });
+
+        // Upload Foto Produk & Logo (Mode Admin)
+        document.getElementById('localPhotoInput').addEventListener('change', handleLocalPhotoAndLogoUpload);
+        document.getElementById('localLogoInput').addEventListener('change', handleCustomLogoUpload);
+        document.getElementById('modalSinglePhotoInput').addEventListener('change', handleSingleProductPhotoUpload);
+
+        // Modal Controls
+        document.getElementById('closeModalBtn').addEventListener('click', closeProductModal);
+        document.getElementById('productModal').addEventListener('click', (e) => {
+          if (e.target.id === 'productModal') closeProductModal();
+        });
+
+        document.getElementById('modalQtyMinus').addEventListener('click', () => {
+          if (state.modal.qty > 1) {
+            state.modal.qty -= 1;
+            document.getElementById('modalQtyValue').textContent = state.modal.qty;
+          }
+        });
+        document.getElementById('modalQtyPlus').addEventListener('click', () => {
+          if (state.modal.qty < 99) {
+            state.modal.qty += 1;
+            document.getElementById('modalQtyValue').textContent = state.modal.qty;
+          }
+        });
+
+        document.getElementById('modalAddToCartBtn').addEventListener('click', addToCartFromModal);
+        document.getElementById('modalDirectWa1').addEventListener('click', () => directOrderModalViaWhatsApp(1));
+        document.getElementById('modalDirectWa2').addEventListener('click', () => directOrderModalViaWhatsApp(2));
+
+        // Cart Controls
+        document.getElementById('openCartBtn').addEventListener('click', openCartDrawer);
+        document.getElementById('footerOpenCartBtn').addEventListener('click', openCartDrawer);
+        document.getElementById('closeCartBtn').addEventListener('click', closeCartDrawer);
+        document.getElementById('cartBackdrop').addEventListener('click', closeCartDrawer);
+
+        // Checkout Dual Admin
+        document.getElementById('checkoutWa1Btn').addEventListener('click', () => checkoutCartViaWhatsApp(1));
+        document.getElementById('checkoutWa2Btn').addEventListener('click', () => checkoutCartViaWhatsApp(2));
+
+        // Size Chart Tabs
+        const tabTee = document.getElementById('sizeTabTee');
+        const tabLS = document.getElementById('sizeTabLongSleeve');
+        const tableTee = document.getElementById('sizeTableTee');
+        const tableLS = document.getElementById('sizeTableLongSleeve');
+
+        tabTee.addEventListener('click', () => {
+          tabTee.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-obsidian transition-colors';
+          tabLS.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-zinc-400 hover:text-white transition-colors';
+          tableTee.classList.remove('hidden');
+          tableLS.classList.add('hidden');
+        });
+        tabLS.addEventListener('click', () => {
+          tabLS.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-obsidian transition-colors';
+          tabTee.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-zinc-400 hover:text-white transition-colors';
+          tableLS.classList.remove('hidden');
+          tableTee.classList.add('hidden');
+        });
+
+        // Size Calculator
+        document.getElementById('sizeCalcForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const h = parseInt(document.getElementById('calcHeight').value, 10) || 170;
+          const w = parseInt(document.getElementById('calcWeight').value, 10) || 65;
+          const fitPref = document.querySelector('input[name="fitPref"]:checked')?.value || 'regular';
+          const res = calculateRecommendedSize(h, w, fitPref);
+          document.getElementById('calcResultBadge').textContent = res.size;
+          document.getElementById('calcResultDesc').textContent = res.desc;
+        });
+
+        // Floating WhatsApp Dual-Admin Popup
+        const waFloatBtn = document.getElementById('waFloatBtn');
+        const waFloatPopup = document.getElementById('waFloatPopup');
+        const closeWaPopupBtn = document.getElementById('closeWaPopupBtn');
+
+        waFloatBtn.addEventListener('click', () => {
+          const isHidden = waFloatPopup.classList.toggle('hidden');
+          waFloatBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        closeWaPopupBtn.addEventListener('click', () => {
+          waFloatPopup.classList.add('hidden');
+          waFloatBtn.setAttribute('aria-expanded', 'false');
+        });
+
+        // Tutup modal/drawer dengan tombol ESC
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            closeProductModal();
+            closeCartDrawer();
+            waFloatPopup.classList.add('hidden');
+          }
+        });
+      }
+
+      // Bootstrap aplikasi saat DOM siap
+      document.addEventListener('DOMContentLoaded', () => {
+        initAdminModeFromUrlAndGesture();
+        loadCart();
+        initEvents();
+        mountBrandLogos();
+        renderProducts();
+        renderCart();
+      });
+    })();
+  </script>
+</body>
+</html>
